@@ -231,3 +231,75 @@ footer p{color:#d1e3d9;margin-top:7px;font-size:.85rem;line-height:1.4}
  .bottom-cta .btn{justify-self:start}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* The logo palette carries through the navigation, hero, and booking controls. */
+:root{
+  --paper:#fcf8ef;
+  --white:#fffdf8;
+  --mist:#f4edde;
+  --teal:#243b55;
+  --dark:#101d2b;
+  --ink:#172332;
+  --muted:#4f5965;
+  --lime:#e7c786;
+  --line:#dfd4bf;
+  --soft:#eae0cc;
+  --gold:#e7c786;
+  --navy:#101c29;
+}
+:focus-visible{outline-color:#ad671f}
+.demo-strip{background:#09131f;color:#e1d9cb}
+.demo-strip span{color:var(--gold)}
+.site-header{background:#111d2a;border-color:#3f3b36;color:#fbf3e3}
+.brand{background:#111d2a;border-color:#534733}
+.main-nav a{color:#fbf3e3}
+.main-nav a:hover{color:var(--gold)}
+.menu-toggle{color:#fbf3e3}
+.btn.primary{background:#dcb679;border-color:#ad7c3d;color:#221b13}
+.btn.primary:hover:not(:disabled){background:#efcc90}
+.btn.secondary{border-color:#a8906d;color:#283b50}
+.btn.secondary:hover{background:#eee2cf}
+.btn.lime{color:#211b14}
+.btn.lime:hover{background:#f4dbac}
+.hero{
+  background:radial-gradient(ellipse at 12% 10%,#243750 0%,#19283d 33%,#101c29 75%);
+  color:#fff5e4;
+}
+.hero .eyebrow,.hero h1 em{color:#ebca8c}
+.hero h1{font-weight:765;letter-spacing:-.064em}
+.hero-intro,.hero-note{color:#e3ded5}
+.hero-note svg{color:#edcc94}
+.hero-note span{background:#b6a286}
+.hero .btn.secondary{color:#fff5e4;border-color:#b39b75}
+.hero .btn.secondary:hover{background:#2d3d52}
+.hero-photo{border:1px solid #b49768;background:#223247}
+.hero-photo::after{background:linear-gradient(0deg,#101828a3,transparent)}
+.hero-photo figcaption{background:#fffaf0}
+.hero-photo figcaption>span,.estimate-icon,.receipt-icon{background:#eccd94}
+.benefits{background:#eee4d1;border-color:#deceb0}
+.benefits .wrap>div{color:#34435a}
+.benefits .wrap>div+div,.benefits .wrap>div:nth-child(n+3){border-color:#d3c19d}
+.eyebrow{color:#68502b}
+.service-card{box-shadow:0 4px 13px #483d2812}
+.service-icon{background:#f3e5c9;color:#574022}
+.progress li span{border-color:#bca989}
+.progress [aria-current]{color:#5c431f}
+.progress [aria-current] span{background:#263c56;border-color:#263c56}
+.field input,.field select,.field textarea,.counter{border-color:#b5a487;background:#fffefa}
+.field input::placeholder,.field textarea::placeholder{color:#5b5f66}
+.counter button{border-color:#bca989}
+.choice,.extra{border-color:#b5a487}
+.choice:has(input:checked),.extra:has(input:checked){background:#f4e8d1;border-color:#9b7544}
+.estimate{background:#17263b}
+.estimate p{color:#e4dccb}
+.estimate-meta{border-color:#857457}
+.coverage{background:#eee4d1}
+.cities li{background:#fff9ec;border-color:#c8b592}
+.faq details{border-color:#cdbda0}
+.bottom-cta{background:#243b55}
+.bottom-cta p{color:#e9e1d4}
+footer{background:#0d1826}
+footer p{color:#e3dbc9}
+@media(max-width:830px){
+  .main-nav{background:#142236;border-color:#5b513f}
+}
