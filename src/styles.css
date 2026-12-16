@@ -303,3 +303,75 @@ footer p{color:#e3dbc9}
 @media(max-width:830px){
   .main-nav{background:#142236;border-color:#5b513f}
 }
+
+/* Rose and blush brand palette */
+:root{
+  --paper:#fff3f7;
+  --white:#fffdfd;
+  --mist:#f9e5ec;
+  --teal:#b43b67;
+  --dark:#5b2039;
+  --ink:#2c1b23;
+  --muted:#66535c;
+  --lime:#f0b9cc;
+  --line:#e8ccd7;
+  --soft:#f5dce5;
+  --gold:#d9a7ba;
+  --navy:#5b2039;
+  color:var(--ink);
+  background:var(--paper);
+}
+body{background:var(--paper);color:var(--ink)}
+.demo-strip{background:#5b2039;color:#fff3f7}
+.demo-strip span{color:#f3bfd0}
+.site-header{background:#fff3f7;border-color:#e8ccd7;color:var(--ink)}
+.main-nav{background:#fff3f7;border-color:#e8ccd7}
+.main-nav a{color:#5b2039}
+.main-nav a:hover{color:#b43b67}
+.menu-toggle{color:#5b2039}
+.btn.primary{background:#b43b67;border-color:#a8325d;color:#fff}
+.btn.primary:hover:not(:disabled){background:#982b54}
+.btn.secondary{border-color:#c98da5;color:#5b2039}
+.btn.secondary:hover{background:#f8e4eb}
+.btn.lime{background:#f0b9cc;border-color:#e6a9bf;color:#542039}
+.btn.lime:hover{background:#f7ccda}
+.hero{
+  background:radial-gradient(ellipse at 14% 18%,#f8d9e4 0%,#fff3f7 70%);
+  color:var(--ink);
+}
+.hero .eyebrow,.hero h1 em{color:#a52f5b}
+.hero-intro,.hero-note{color:#59444e}
+.hero-note svg{color:#a52f5b}
+.hero-note span{background:#c489a1}
+.hero .btn.secondary{color:#5b2039;border-color:#bd7894}
+.hero .btn.secondary:hover{background:#f8e3eb}
+.hero-photo{border-color:#e0b5c4;background:#f4d9e3}
+.hero-photo::after{background:linear-gradient(0deg,#38172699,transparent)}
+.hero-photo figcaption{background:#fffdfd}
+.hero-photo figcaption>span,.estimate-icon,.receipt-icon{background:#f0b9cc;color:#5b2039}
+.benefits{background:#f8e3eb;border-color:#e8ccd7}
+.benefits .wrap>div{color:#54263a}
+.benefits .wrap>div+div,.benefits .wrap>div:nth-child(n+3){border-color:#e6c5d1}
+.eyebrow{color:#8d3156}
+.service-card{box-shadow:0 4px 13px #5b20390d}
+.service-icon{background:#f8e1e9;color:#9e315a}
+.progress [aria-current]{color:#8d3156}
+.progress [aria-current] span{background:#b43b67;border-color:#b43b67}
+.progress [data-complete=true] span{background:#f5dce5;border-color:#f5dce5;color:#7b3150}
+.field input,.field select,.field textarea,.counter{border-color:#d6b6c3;background:#fffdfd}
+.field input::placeholder,.field textarea::placeholder{color:#6e5d64}
+.counter button{border-color:#d6b6c3;color:#5b2039}
+.choice,.extra{border-color:#d6b6c3}
+.choice:has(input:checked),.extra:has(input:checked){background:#f8e3eb;border-color:#be7893}
+.estimate{background:#64243f}
+.estimate p{color:#f2d9e3}
+.estimate-meta{border-color:#a8758a}
+.coverage{background:#f8e3eb}
+.cities li{background:#fff9fb;border-color:#e2c3d0}
+.faq details{border-color:#e2c3d0}
+.bottom-cta{background:#a8325d;color:#fff}
+.bottom-cta p{color:#ffe8f0}
+footer{background:#4b1b32;color:#fff3f7}
+footer p{color:#f0dce4}
+:focus-visible{outline-color:#a8325d}
+@media(max-width:830px){.main-nav{background:#fff3f7;border-color:#e8ccd7}}
