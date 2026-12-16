@@ -4,7 +4,7 @@ import Booking from './Booking'
 import { demoAreas, initialQuote, serviceKeys, services, type Service } from './data'
 
 const icons = {home: House,turnover: BedDouble,move: KeyRound,deep: Sparkles}
-const menu = [['Services','#services'],['For property managers','#property-managers'],['Service areas','#service-areas'],['FAQ','#faq']]
+const menu = [['Services','#services'],['About','#about'],['For property managers','#property-managers'],['Service areas','#service-areas'],['FAQ','#faq']]
 const asset=(file: string)=>import.meta.env.BASE_URL+'images/'+file
 
 const faq=[
@@ -106,6 +106,23 @@ export default function App() {
           <a href="#booking" className="btn primary" onClick={()=>choose('turnover')}>Price a rental turnover <ArrowRight size={17}/></a>
         </div>
       </section>
+      <section className="section wrap owner-section" id="about" aria-labelledby="about-title">
+        <div className="owner-photo-wrap owner-profile-visual" role="img" aria-label="Jason, owner of His & Hers Property Solutions">
+          <span className="owner-monogram" aria-hidden="true">J</span>
+          <span className="owner-photo-mark">Jason · Owner</span>
+        </div>
+        <div className="owner-copy">
+          <span className="eyebrow"><House size={16}/> Meet the owner</span>
+          <h2 id="about-title">Thoughtful care, with a personal touch.</h2>
+          <p>As the owner of His &amp; Hers Property Solutions, Jason understands that inviting someone to care for your home or rental takes trust. His approach starts with listening—learning what matters to you, how the space is used, and what a good result looks like.</p>
+          <p>From recurring home cleaning to rental turnovers, each visit is planned around the property and the people who depend on it. Clear communication, thoughtful details, and a straightforward plan help make every handoff feel easier.</p>
+          <div className="owner-details" aria-label="What clients can expect">
+            <div><strong>A personal point of contact</strong><span>Clear communication from the first conversation.</span></div>
+            <div><strong>Care shaped around the space</strong><span>Service options for homes, rentals, and move-outs.</span></div>
+          </div>
+          <a href="#services" className="text-link">Explore cleaning services <ArrowRight size={17}/></a>
+        </div>
+      </section>
       <Coverage/>
       <section className="section wrap faq-grid" id="faq">
         <header className="section-heading"><span className="eyebrow"><Layers3 size={16}/> Cleaning FAQs</span><h2>Before your first clean.</h2><p>From choosing a service to getting the property ready.</p></header>
@@ -117,7 +134,7 @@ export default function App() {
     </main>
     <footer><div className="wrap footer-content">
       <div><Brand/><p>Home, rental, and move-out cleaning in the New Braunfels area.</p></div>
-      <div><h3>Explore</h3><a href="#services">Cleaning services</a><a href="#property-managers">Property managers</a><a href="#service-areas">Service areas</a></div>
+      <div><h3>Explore</h3><a href="#services">Cleaning services</a><a href="#about">About the owner</a><a href="#property-managers">Property managers</a><a href="#service-areas">Service areas</a></div>
       <div><h3>Plan your visit</h3><a href="#booking">Quote &amp; scheduling</a><a href="#faq">Cleaning FAQs</a><p><MapPin size={15}/> New Braunfels, Texas</p></div>
       <div className="footer-note"><ShieldCheck size={19}/><p>This site is a demonstration. It does not transmit requests or take payments.</p></div>
     </div></footer>

@@ -375,3 +375,90 @@ footer{background:#4b1b32;color:#fff3f7}
 footer p{color:#f0dce4}
 :focus-visible{outline-color:#a8325d}
 @media(max-width:830px){.main-nav{background:#fff3f7;border-color:#e8ccd7}}
+
+
+/* Owner profile: a personal introduction within the existing blush brand system. */
+.owner-section{
+  display:grid;
+  grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr);
+  gap:clamp(30px,6vw,86px);
+  align-items:center;
+}
+.owner-photo-wrap{
+  position:relative;
+  width:min(100%,470px);
+  aspect-ratio:4/5;
+  padding:8px;
+  margin-inline:auto;
+  overflow:hidden;
+  background:#f8e3eb;
+  border:1px solid #e0b5c4;
+}
+.owner-photo-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 32%;
+  border:1px solid #fff3f7;
+  filter:brightness(1.06) contrast(1.03);
+}
+.owner-photo-mark{
+  position:absolute;
+  left:20px;
+  bottom:20px;
+  padding:8px 12px;
+  color:#fff3f7;
+  background:#5b2039e8;
+  border:1px solid #f3bfd080;
+  font-size:.84rem;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.owner-copy{max-width:650px}
+.owner-copy h2{margin-top:12px;max-width:620px}
+.owner-copy>p{margin-top:18px;max-width:620px;font-size:1.02rem;line-height:1.75}
+.owner-details{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin:27px 0 22px;
+  border-block:1px solid var(--line);
+}
+.owner-details>div{display:grid;align-content:start;gap:5px;padding:16px 12px 16px 0}
+.owner-details>div+div{border-left:1px solid var(--line);padding-left:18px}
+.owner-details strong{color:var(--ink);font-size:.9rem;line-height:1.4}
+.owner-details span{color:var(--muted);font-size:.85rem;line-height:1.55}
+.owner-copy .text-link{min-height:44px}
+@media(max-width:830px){
+  .owner-section{grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:28px}
+  .owner-photo-wrap{max-width:390px}
+}
+@media(max-width:600px){
+  .owner-section{grid-template-columns:1fr;gap:25px}
+  .owner-photo-wrap{width:100%;max-width:430px;aspect-ratio:4/4.6}
+  .owner-copy>p{font-size:1rem}
+  .owner-details{grid-template-columns:1fr}
+  .owner-details>div{padding:14px 0}
+  .owner-details>div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}
+}
+.owner-profile-visual{
+  display:grid;
+  place-items:center;
+  background:
+    radial-gradient(ellipse at 50% 30%,#fff9fb 0%,#f7dfe8 42%,#eec6d4 100%);
+}
+.owner-monogram{
+  display:grid;
+  place-items:center;
+  width:clamp(160px,20vw,260px);
+  aspect-ratio:1;
+  border:1px solid #d8a7b9;
+  outline:8px solid #fff3f7;
+  outline-offset:7px;
+  color:#8d3156;
+  background:#fff8fb;
+  font-family:var(--display);
+  font-size:clamp(6rem,12vw,10rem);
+  line-height:1;
+  font-weight:500;
+  letter-spacing:-.08em;
+}
